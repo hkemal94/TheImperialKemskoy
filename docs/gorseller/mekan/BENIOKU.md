@@ -17,6 +17,9 @@ Canva'da kâğıt kukla olarak ayrıca gelir.
 | `dis-gorunus-taslak-28-11-2026.jpg` | Otelin dış görünüşü (28 Kasım 2026) |
 | `resepsiyon-arkasi-taslak-28-11-2026.jpg` | Resepsiyon masasının arkası (28 Kasım 2026) |
 | `pano-kkm-modeli-ve-cizimler-28-11-2026.jpg` | Karşılaştırma panosu: solda KKM'deki otel modeli ve giriş katı planı, sağda bu üç çizim |
+| `imperial-dis-plana-gore.jpg` | Dış görünüş, 29 Kasım, plana göre yeniden çizim (Kemal'in 28 Kasım notları). Yapay zekâ taslağı, Kemal onaylamadı |
+| `imperial-lobi-plana-gore.jpg` | Lobi, 29 Kasım, plana göre yeniden çizim (Kemal'in 28 Kasım notları). Yapay zekâ taslağı, Kemal onaylamadı |
+| `imperial-resepsiyon-plana-gore.jpg` | Resepsiyon, 29 Kasım, plana göre yeniden çizim (Kemal'in 28 Kasım notları). Yapay zekâ taslağı, Kemal onaylamadı |
 
 ## Kems'in ön eleme notları
 
@@ -25,5 +28,11 @@ Canva'da kâğıt kukla olarak ayrıca gelir.
   villa gibi; kuleler ve sütunlu sundurma belirgin değil.
 - **(b) Lobide palmiye ve çeşme var**; künyede ve planda yok.
 - **(c) Resepsiyon arkasında lobby bar tezgâhı belirgin değil.**
+
+29 Kasım çizimleri için:
+
+- **Dış:** sağdaki kule köşede değil.
+- **Lobi:** avlu kapalı görünüyor (planda arkaya açık); banko renkleri marka renkleri değil.
+- **Resepsiyon:** avlunun arkası kapalı; avluda zeytin ağaçları var, künyede yok.
 
 Bu notlar Kemal'in kararı değildir; Kemal'in yönü gelince çizimler buna göre yenilenir.
