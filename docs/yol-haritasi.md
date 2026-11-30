@@ -1,6 +1,6 @@
 # The Imperial Kemskoy · Yol haritası
 
-Son güncelleme: **28 Kasım 2026**. Bu dosya her PR'da güncellenir. KKM'nin
+Son güncelleme: **1 Aralık 2026**. Bu dosya her PR'da güncellenir. KKM'nin
 oyun sayfası onu buradan okur. Kararların ayrıntısı `docs/tasarim-belgesi.md`'de;
 bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazılmaz.
 
@@ -12,6 +12,7 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 | Son biten | Belge: görsel dil kararı (tasarım belgesi 0.3; öneri `ajans/gorsel-dil-karari`); oyunda değişen yok |
 | Eski çalışma | `claude/exciting-ride-wteyia` dalından hiçbir şey alınmaz (Kemal, 16 Kasım) |
 | Yayın | Deneme sürümü GitHub Pages'te: https://hkemal94.github.io/TheImperialKemskoy/ ; içinde eski iskelet duruyor; tarih yok |
+| Uygulama ikonu | Kemal onayladı (30 Kasım–1 Aralık): lacivert zemin, altın otel silüeti; sekme ikonu ve "Ana ekrana ekle" ikonu (`public/ikon/`) |
 | KKM | 11 Kasım: resepsiyon ekranı KKM'de kapak, otelin logosu künyede (`docs/logo.webp`) |
 
 ## Sıra (baştan plan, tasarım belgesi 8. bölüm)
