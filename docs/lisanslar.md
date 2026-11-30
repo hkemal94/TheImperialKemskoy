@@ -19,3 +19,9 @@ kullanmaya izin verir; yazı tipi dosyası tek başına satılamaz.
 | Ad | Nerede | Kaynak | Lisans |
 |---|---|---|---|
 | The Imperial Kemskoy uygulama ikonu | Sekme ikonu (favicon), "Ana ekrana ekle" ikonu (`public/ikon/`, `public/favicon.ico`, `public/manifest.webmanifest`) | Kems Ajans taslağı, Kemal onayladı (30 Kasım–1 Aralık 2026); yalnız boyutlandırıldı | Kems Company'nin |
+
+## Araçlar (oyuna girmez)
+
+| Ad | Nerede | Kaynak | Lisans |
+|---|---|---|---|
+| three.js 0.170.0 | İç mekân maketi (`araclar/maket/`), yalnız kare çekmek için; oyunun derlemesine girmez | https://github.com/mrdoob/three.js · paket `three` | MIT |

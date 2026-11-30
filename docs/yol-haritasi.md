@@ -9,7 +9,7 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 | | |
 |---|---|
 | Aşama | **Baştan** (Kemal, 16 Kasım 2026). Görsel dil seçildi (25 Kasım); sırada İllüstratör'ün yeni çizimleri (mekân, kalem-suluboya), sonra kod |
-| Son biten | Belge: görsel dil kararı (tasarım belgesi 0.3; öneri `ajans/gorsel-dil-karari`); oyunda değişen yok |
+| Son biten | İç mekân maketi (taslak, 30 Kasım 2026): giriş katı planından kodla kurulmuş maket ve masa arkası bakışları; 4 soru Kemal'de (`docs/maket-sorulari.md`); oyunda değişen yok |
 | Eski çalışma | `claude/exciting-ride-wteyia` dalından hiçbir şey alınmaz (Kemal, 16 Kasım) |
 | Yayın | Deneme sürümü GitHub Pages'te: https://hkemal94.github.io/TheImperialKemskoy/ ; içinde eski iskelet duruyor; tarih yok |
 | Uygulama ikonu | Kemal onayladı (30 Kasım–1 Aralık): lacivert zemin, altın otel silüeti; sekme ikonu ve "Ana ekrana ekle" ikonu (`public/ikon/`) |
@@ -20,10 +20,12 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 1. Sorular (Oyun Tasarımcısı): **bitti** (16 Kasım 2026)
 2. Görsel dil denemeleri (İllüstratör): **bitti** (25 Kasım 2026)
 3. Kemal bir görsel dil seçer: **bitti** (25 Kasım 2026): kalem-suluboya mekân, kâğıt kukla karakterler
-4. Çizimler (İllüstratör), seçilen dille; önce mekân (kalem-suluboya), otel binası KKM'deki modelden: **sırada**
+4. Çizimler (İllüstratör), seçilen dille; önce mekân (kalem-suluboya), otel binası KKM'deki modelden: **sırada**. İç mekân çizimleri maketin bakışlarından yapılır (Kemal 30 Kasım: kendi modelinin yerine)
 5. Kod (Oyun Geliştiricisi), yalnız onaylı çizimlerle, öneri PR'ıyla
 
 ## Bitenler
+
+- İç mekân maketi (30 Kasım 2026, Kemal: "Başlasın, benimkinin yerine"): 4 Kasım giriş katı planından three.js ile kurulan basit maket (`araclar/maket/`, `npm run maket` kareleri çeker); masa arkası, sağa, sola, avluya, anahtar panosuna bakış ve kuşbakışı `docs/gorseller/maket/`. Banko, anahtar panosu, pencere ve avlu duvarı için seçenekli kareler; karar Kemal'de (`docs/maket-sorulari.md`). Taslak, kanon değil
 
 - Mekân çizimlerinin ilk taslakları (28 Kasım 2026, İllüstratör): lobi, dış görünüş, resepsiyon arkası ve KKM modeliyle yan yana pano `docs/gorseller/mekan/` altında; 29 Kasım'da plana göre yeniden çizilen dış, lobi ve resepsiyon taslakları eklendi (Kemal'in 28 Kasım notları); yapay zekâ taslağı, Kemal onaylamadı, kanon değil. Çatı kararı (25 Kasım 2026, Kemal): kiremit kırmızısı, KKM modelindeki gibi
 - Görsel dil kararı (25 Kasım 2026, Kemal): mekân kalem-suluboya, karakterler Canva'da kâğıt kukla (denemelerden 1. ve 2.'nin dili); otel binasının biçimi KKM'deki otel modelinden ve planlarından, ek uydurma yok
@@ -43,6 +45,8 @@ Aşağıdaki işler yapılmıştı; yeni planda esas alınmaz. Kod yeniden yazı
 - Eski iskelet (üç bölgeli tek ekran, yalnız fare, masadaki tarih 01.11.2007): eski, baştan
 
 ## Bekleyenler (Kemal'in kararı)
+
+- İç mekân maketi: banko biçimi, anahtar panosunun yeri, pencere tipi, avlu duvarı (`docs/maket-sorulari.md`)
 
 - Hikâye ve sandbox modlarının ayrıntısı
 - Zorluk seviyeleri ve hangi becerinin hangi seviyede açık olduğu
