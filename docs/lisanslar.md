@@ -13,3 +13,9 @@ ad, kaynak, lisans.
 Lisans 15 Kasım 2026'da iki kaynaktan denetlendi: yazı tiplerinin kendi depolarındaki lisans dosyası
 (`OFL.txt`, `LICENSE.txt`) ve kurulan paketlerin lisans dosyası. SIL OFL 1.1 oyunda ve ticari üründe
 kullanmaya izin verir; yazı tipi dosyası tek başına satılamaz.
+
+## Uygulama ikonu
+
+| Ad | Nerede | Kaynak | Lisans |
+|---|---|---|---|
+| The Imperial Kemskoy uygulama ikonu | Sekme ikonu (favicon), "Ana ekrana ekle" ikonu (`public/ikon/`, `public/favicon.ico`, `public/manifest.webmanifest`) | Kems Ajans taslağı, Kemal onayladı (30 Kasım–1 Aralık 2026); yalnız boyutlandırıldı | Kems Company'nin |
