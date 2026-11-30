@@ -44,7 +44,7 @@ Onaylı dış çizimde üst katlar düz üstlü dikdörtgen pencereli; giriş ka
    ![C3](https://raw.githubusercontent.com/hkemal94/TheImperialKemskoy/ajans/ic-mekan-maket/docs/gorseller/maket/c3-pencere-yere-kadar-kemerli.jpg)
 
 **Kemal'in cevabı (30 Kasım):** C3 · yere kadar inen kemerli pencere; hem avluya hem dışa.
-Not: dış cephe pencereleri dış çizimle farklı (onaylı dış çizimde giriş katında düz üstlü dikdörtgen pencere var), Kemal'e soruldu.
+Dış cephe (Kemal, 30 Kasım): dışta da yere kadar kemerli. Dış çizim (5 kat, 29 Kasım) buna göre yeniden çiziliyor; yalnız giriş katı pencereleri değişir, Kemal'in onayına gidiyor.
 
 ## D · Masadan neler görünüyor (avlu duvarı)
 

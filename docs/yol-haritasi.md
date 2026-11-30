@@ -25,7 +25,7 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 
 ## Bitenler
 
-- İç mekân maketi (30 Kasım 2026, Kemal: "Başlasın, benimkinin yerine"): 4 Kasım giriş katı planından three.js ile kurulan basit maket (`araclar/maket/`, `npm run maket` kareleri çeker); masa arkası, sağa, sola, avluya, anahtar panosuna bakış ve kuşbakışı `docs/gorseller/maket/`. Kemal'in cevapları (30 Kasım 2026): iki kademeli banko + alçak bölme; anahtar panosu bar tarafındaki yan dolapta; yere kadar inen kemerli pencereler (avluya ve dışa); bankonun karşısındaki avlu duvarı boydan cam. Dış cephe pencereleri onaylı dış çizimden farklı, Kemal'e soruldu. Seçenek kareleri karar kaydı (`docs/maket-sorulari.md`). Taslak, kanon değil
+- İç mekân maketi (30 Kasım 2026, Kemal: "Başlasın, benimkinin yerine"): 4 Kasım giriş katı planından three.js ile kurulan basit maket (`araclar/maket/`, `npm run maket` kareleri çeker); masa arkası, sağa, sola, avluya, anahtar panosuna bakış ve kuşbakışı `docs/gorseller/maket/`. Kemal'in cevapları (30 Kasım 2026): iki kademeli banko + alçak bölme; anahtar panosu bar tarafındaki yan dolapta; yere kadar inen kemerli pencereler (avluya ve dışa); bankonun karşısındaki avlu duvarı boydan cam. Dış cephe pencereleri onaylı dış çizimden farklı, Kemal'e soruldu. Seçenek kareleri karar kaydı (`docs/maket-sorulari.md`). Taslak, kanon değil Dış cephe (Kemal, 30 Kasım): dışta da yere kadar kemerli; dış çizim buna göre yenileniyor, yalnız giriş katı pencereleri değişir.
 
 - Mekân çizimlerinin ilk taslakları (28 Kasım 2026, İllüstratör): lobi, dış görünüş, resepsiyon arkası ve KKM modeliyle yan yana pano `docs/gorseller/mekan/` altında; 29 Kasım'da plana göre yeniden çizilen dış, lobi ve resepsiyon taslakları eklendi (Kemal'in 28 Kasım notları); yapay zekâ taslağı, Kemal onaylamadı, kanon değil. Çatı kararı (25 Kasım 2026, Kemal): kiremit kırmızısı, KKM modelindeki gibi
 - Görsel dil kararı (25 Kasım 2026, Kemal): mekân kalem-suluboya, karakterler Canva'da kâğıt kukla (denemelerden 1. ve 2.'nin dili); otel binasının biçimi KKM'deki otel modelinden ve planlarından, ek uydurma yok
@@ -46,7 +46,6 @@ Aşağıdaki işler yapılmıştı; yeni planda esas alınmaz. Kod yeniden yazı
 
 ## Bekleyenler (Kemal'in kararı)
 
-- Dış cephe pencereleri: maketteki yere kadar kemerli pencere ile onaylı dış çizimdeki düz üstlü pencere farklı (Kemal'e soruldu, 30 Kasım)
 - Hikâye ve sandbox modlarının ayrıntısı
 - Zorluk seviyeleri ve hangi becerinin hangi seviyede açık olduğu
 - Kaybetme hangi modda, hangi biçimde
