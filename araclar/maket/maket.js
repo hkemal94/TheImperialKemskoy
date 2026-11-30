@@ -3,8 +3,8 @@
 // plan x doğu (sağ), plan y kuzey (arka, denizden uzak); ön cephe (deniz) y = -12.
 // three.js'te X = x, Y = yükseklik, Z = -y.
 // Planda olmayan ayrıntılar adresteki seçeneklerle değişir. Varsayılan = Kemal'in 30 Kasım cevapları:
-// iki kademeli banko + alçak bölme, pano bar tarafındaki yan dolapta, yere kadar kemerli pencere,
-// bankonun karşısındaki avlu duvarı boydan cam (avlunun öbür duvarları kemerli pencereli).
+// iki kademeli banko + alçak bölme, pano bar tarafındaki yan dolapta, dışa bakan pencereler düz üstlü
+// (onaylı dış çizimdeki gibi), avluya bakan bütün duvarlar boydan cam, dikmeli (kemer yok).
 import * as THREE from 'three';
 
 const p = new URLSearchParams(location.search);
@@ -12,7 +12,7 @@ const SECIM = {
   banko: p.get('banko') || 'iki',        // iki (iki kademeli) | duz (tek düz tezgâh)
   bolme: p.get('bolme') || 'alcak',      // alcak | tam  (bankolar arası)
   pano: p.get('pano') || 'yan',         // arka (banko arkası duvar) | yan (bankonun yanında dolap) | koridor (personel koridoru)
-  pencere: p.get('pencere') || 'uzun',    // duz (düz lentolu) | kemer (yuvarlak kemerli) | uzun (yere kadar kemerli)
+  pencere: p.get('pencere') || 'duz',    // duz (düz lentolu) | kemer (yuvarlak kemerli) | uzun (yere kadar kemerli)
   avlu: p.get('avlu') || 'cam',      // pencere | sagir | cam
   gorus: p.get('gorus') || 'masa',
   tavan: p.get('tavan') !== '0',
@@ -172,16 +172,15 @@ for (const x of [-4.6, -1.55, 1.55, 4.6]) {
 }
 
 // ---- avlu duvarları ----
-// avlu seçeneği yalnız bankonun karşısındaki duvara (x = 12) uygulanır; öbür avlu duvarları pencere tipiyle
-function avluDuvari(x0, y0, x1, y1, kapilar, karsi = false) {
-  if (karsi && SECIM.avlu === 'cam') return camDuvar(x0, y0, x1, y1);
-  if (!karsi && SECIM.avlu === 'cam') return duvar(x0, y0, x1, y1, { pencere: PD, kapilar, m: M.duvar });
+// avlu seçeneği avluya bakan bütün duvarlara uygulanır (cam: boydan cam, dikmeli)
+function avluDuvari(x0, y0, x1, y1, kapilar) {
+  if (SECIM.avlu === 'cam') return camDuvar(x0, y0, x1, y1);
   return duvar(x0, y0, x1, y1, { pencere: SECIM.avlu === 'sagir' ? null : PD, kapilar, m: M.duvar });
 }
-avluDuvari(12, 0, 12, 36, undefined, true);
+avluDuvari(12, 0, 12, 36);
 avluDuvari(-12, 36, -12, 0);
 // ön blok ile avlu arası: asansör kapıları (plan: 2 asansör, revakın karşısı)
-duvar(-12, 0, 12, 0, { kapilar: [[8.9, 11.1, 2.3], [12.9, 15.1, 2.3]], pencere: SECIM.avlu === 'sagir' ? null : PD });   // asansör kapıları
+avluDuvari(-12, 0, 12, 0, [[8.9, 11.1, 2.3], [12.9, 15.1, 2.3]]);   // asansör kapıları
 kutu(-3.6, -1.0, 0.15, 2.6, 0, KAT, M.asansor);
 kutu(1.0, 3.6, 0.15, 2.6, 0, KAT, M.asansor);
 kutu(-1.0, 1.0, 0.15, 2.6, 0, KAT, M.duvar);

@@ -43,8 +43,7 @@ Onaylı dış çizimde üst katlar düz üstlü dikdörtgen pencereli; giriş ka
 3. **Yere kadar inen kemerli (kapı pencere)**
    ![C3](https://raw.githubusercontent.com/hkemal94/TheImperialKemskoy/ajans/ic-mekan-maket/docs/gorseller/maket/c3-pencere-yere-kadar-kemerli.jpg)
 
-**Kemal'in cevabı (30 Kasım):** C3 · yere kadar inen kemerli pencere; hem avluya hem dışa.
-Dış cephe (Kemal, 30 Kasım): dışta da yere kadar kemerli. Dış çizim (5 kat, 29 Kasım) buna göre yeniden çiziliyor; yalnız giriş katı pencereleri değişir, Kemal'in onayına gidiyor.
+**Kemal'in cevabı (30 Kasım):** C1 · düz üstlü (önce C3 denmişti, aynı gün C1'e döndü). Dışa bakan giriş katı pencereleri onaylı dış çizimdeki gibi; avluya bakan duvarlarda pencere yok, cam duvar (D).
 
 ## D · Masadan neler görünüyor (avlu duvarı)
 
@@ -57,7 +56,7 @@ Masa batıya, misafir alanına bakar (plan). Karşıda avlu duvarı var; ne kada
 3. **Avlu duvarı boydan cam: avlu bütünüyle görünür**
    ![D3](https://raw.githubusercontent.com/hkemal94/TheImperialKemskoy/ajans/ic-mekan-maket/docs/gorseller/maket/d3-avlu-duvari-cam.jpg)
 
-**Kemal'in cevabı (30 Kasım):** D3 · bankonun karşısındaki avlu duvarı boydan cam; avlu bütünüyle görünür. Cam duvarda pencere yok; avlunun öbür duvarlarında C3 kemerleri.
+**Kemal'in cevabı (30 Kasım):** D3 · bankonun karşısındaki avlu duvarı boydan cam; avlu bütünüyle görünür. Avluya bakan öbür duvarlar da aynı dille: boydan cam, dikmeli; kemer yok.
 
 ## Maketin sınırları
 
