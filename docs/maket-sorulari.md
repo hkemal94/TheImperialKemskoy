@@ -2,7 +2,8 @@
 
 Maket 4 Kasım giriş katı planından kodla kuruldu (`araclar/maket/`). Planda yazmayan dört ayrıntı
 seçenek olarak çizildi; her soruda **ilk seçenek önerilen**, karar Kemal'in. Ölçüler öneridir, planda yok.
-Kareler taslaktır, Kemal onaylamadı, kanon değildir.
+Kareler taslaktır, kanon değildir. Kemal 30 Kasım'da dört soruyu cevapladı (aşağıda); maketin
+varsayılanı ve `docs/gorseller/maket/01–06` kareleri bu cevaplarla çizildi. Seçenek kareleri (a–d) karar kaydı olarak duruyor.
 
 ## A · Banko biçimi ve yüksekliği
 
@@ -16,6 +17,8 @@ Planda üç banko (Reception, Concierge, Bell team) yan yana, misafir tarafına 
 3. **Boydan boya tek düz tezgâh:** üç banko tek uzun tezgâh, bölmesiz.
    ![A3](https://raw.githubusercontent.com/hkemal94/TheImperialKemskoy/ajans/ic-mekan-maket/docs/gorseller/maket/a3-banko-tek-duz-tezgah.jpg)
 
+**Kemal'in cevabı (30 Kasım):** A1 · iki kademeli banko, bankolar arası alçak bölme.
+
 ## B · Anahtar panosunun yeri
 
 Pano 4 × 5 (101–105 … 401–405; eski oda düzeni kararı). Planda yeri yok. Maketteki ölçüsü yaklaşık 1,5 × 1,2 m (öneri).
@@ -26,6 +29,8 @@ Pano 4 × 5 (101–105 … 401–405; eski oda düzeni kararı). Planda yeri yok
    ![B2](https://raw.githubusercontent.com/hkemal94/TheImperialKemskoy/ajans/ic-mekan-maket/docs/gorseller/maket/b2-pano-yan-dolap.jpg)
 3. **Arkadaki personel koridorunda, misafir görmez:** anahtar için kapıdan çıkılır.
    ![B3](https://raw.githubusercontent.com/hkemal94/TheImperialKemskoy/ajans/ic-mekan-maket/docs/gorseller/maket/b3-pano-personel-koridoru.jpg)
+
+**Kemal'in cevabı (30 Kasım):** B2 · pano bankonun yanında, bar tarafındaki dolapta.
 
 ## C · Pencere tipi (dışa ve avluya)
 
@@ -38,6 +43,9 @@ Onaylı dış çizimde üst katlar düz üstlü dikdörtgen pencereli; giriş ka
 3. **Yere kadar inen kemerli (kapı pencere)**
    ![C3](https://raw.githubusercontent.com/hkemal94/TheImperialKemskoy/ajans/ic-mekan-maket/docs/gorseller/maket/c3-pencere-yere-kadar-kemerli.jpg)
 
+**Kemal'in cevabı (30 Kasım):** C3 · yere kadar inen kemerli pencere; hem avluya hem dışa.
+Not: dış cephe pencereleri dış çizimle farklı (onaylı dış çizimde giriş katında düz üstlü dikdörtgen pencere var), Kemal'e soruldu.
+
 ## D · Masadan neler görünüyor (avlu duvarı)
 
 Masa batıya, misafir alanına bakar (plan). Karşıda avlu duvarı var; ne kadar açık olduğu yazmıyor. Sağda uzakta otelin girişi, solda lobby bar ve oturma her seçenekte görünür.
@@ -48,6 +56,8 @@ Masa batıya, misafir alanına bakar (plan). Karşıda avlu duvarı var; ne kada
    ![D2](https://raw.githubusercontent.com/hkemal94/TheImperialKemskoy/ajans/ic-mekan-maket/docs/gorseller/maket/d2-avlu-duvari-sagir.jpg)
 3. **Avlu duvarı boydan cam: avlu bütünüyle görünür**
    ![D3](https://raw.githubusercontent.com/hkemal94/TheImperialKemskoy/ajans/ic-mekan-maket/docs/gorseller/maket/d3-avlu-duvari-cam.jpg)
+
+**Kemal'in cevabı (30 Kasım):** D3 · bankonun karşısındaki avlu duvarı boydan cam; avlu bütünüyle görünür. Cam duvarda pencere yok; avlunun öbür duvarlarında C3 kemerleri.
 
 ## Maketin sınırları
 
