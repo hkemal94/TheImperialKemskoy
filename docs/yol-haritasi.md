@@ -9,7 +9,7 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 | | |
 |---|---|
 | Aşama | **Baştan** (Kemal, 16 Kasım 2026). Görsel dil seçildi (25 Kasım); sırada İllüstratör'ün yeni çizimleri (mekân, kalem-suluboya), sonra kod |
-| Son biten | İç mekân maketi (taslak, 30 Kasım 2026): giriş katı planından kodla kurulmuş maket ve masa arkası bakışları; Kemal 4 soruyu cevapladı (`docs/maket-sorulari.md`); oyunda değişen yok |
+| Son biten | Yer tutucu denetimi (1 Aralık 2026; öneri `ajans/yer-tutucular`): derleme önce ekrandaki yazıların dosyasına bakar, "[YER TUTUCU", "[PLACEHOLDER" ya da "[Kemal]" kalırsa uyarı yazar (durdurmaz); bugün hiç yok; oyunda değişen yok. Önceki: İç mekân maketi (taslak, 30 Kasım 2026): giriş katı planından kodla kurulmuş maket ve masa arkası bakışları; Kemal 4 soruyu cevapladı (`docs/maket-sorulari.md`); oyunda değişen yok |
 | Eski çalışma | `claude/exciting-ride-wteyia` dalından hiçbir şey alınmaz (Kemal, 16 Kasım) |
 | Yayın | Deneme sürümü GitHub Pages'te: https://hkemal94.github.io/TheImperialKemskoy/ ; içinde eski iskelet duruyor; tarih yok |
 | Uygulama ikonu | Kemal onayladı (30 Kasım–1 Aralık): lacivert zemin, altın otel silüeti; sekme ikonu ve "Ana ekrana ekle" ikonu (`public/ikon/`) |
@@ -25,6 +25,7 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 
 ## Bitenler
 
+- Yer tutucu denetimi (1 Aralık 2026, Kemal: ekrana "[YER TUTUCU …]" yazıları çıkmasın): `araclar/yer-tutucu-denetimi.mjs`, `npm run build`'in ilk adımı; `src/i18n/` ve `index.html`'i tarar, bulursa uyarı yazar, derlemeyi durdurmaz. Bu oyunda bulunan yer tutucu yok
 - İç mekân maketi (30 Kasım 2026, Kemal: "Başlasın, benimkinin yerine"): 4 Kasım giriş katı planından three.js ile kurulan basit maket (`araclar/maket/`, `npm run maket` kareleri çeker); masa arkası, sağa, sola, avluya, anahtar panosuna bakış ve kuşbakışı `docs/gorseller/maket/`. Kemal'in cevapları (30 Kasım 2026): iki kademeli banko + alçak bölme; anahtar panosu bar tarafındaki yan dolapta; dışa bakan pencereler düz üstlü, onaylı dış çizimdeki gibi (önce kemerli denmişti, aynı gün düz üstlüye döndü); avluya bakan bütün duvarlar boydan cam, dikmeli (kemer yok). Seçenek kareleri karar kaydı (`docs/maket-sorulari.md`). Taslak, kanon değil
 
 - Mekân çizimlerinin ilk taslakları (28 Kasım 2026, İllüstratör): lobi, dış görünüş, resepsiyon arkası ve KKM modeliyle yan yana pano `docs/gorseller/mekan/` altında; 29 Kasım'da plana göre yeniden çizilen dış, lobi ve resepsiyon taslakları eklendi (Kemal'in 28 Kasım notları); yapay zekâ taslağı, Kemal onaylamadı, kanon değil. Çatı kararı (25 Kasım 2026, Kemal): kiremit kırmızısı, KKM modelindeki gibi
