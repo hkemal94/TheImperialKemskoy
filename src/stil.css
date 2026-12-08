@@ -1,0 +1,39 @@
+/* Marka renkleri: lacivert zemin, krem yazı, kiremit yalnız ince çizgide (az). */
+:root {
+  --lacivert: #0e1c4f;
+  --krem: #f3efe8;
+  --kiremit: #f26b6f;
+  /* Poppins depoda yok; dışarıdan yazı tipi istenmez. Bilgisayarda varsa Poppins, yoksa sistem yazı tipi. */
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: var(--krem);
+  background: var(--lacivert);
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+main { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+
+h1 {
+  font-weight: 500;
+  font-size: clamp(1.9rem, 6vw, 3.2rem);
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+.cizgi { width: 2.5rem; height: 2px; background: var(--kiremit); margin: 1.5rem auto; border: 0; }
+
+.durum { font-size: clamp(1rem, 2.6vw, 1.2rem); font-weight: 300; opacity: 0.9; }
+.durum-en { font-size: 0.8rem; font-weight: 300; opacity: 0.55; margin-top: 0.35rem; letter-spacing: 0.04em; }
+
+footer { font-size: 0.75rem; letter-spacing: 0.12em; opacity: 0.6; }

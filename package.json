@@ -4,23 +4,12 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --port 4730",
     "build": "node araclar/yer-tutucu-denetimi.mjs && tsc -b && vite build",
     "preview": "vite preview",
-    "maket": "node araclar/maket/cek.mjs",
     "denetim:yer-tutucu": "node araclar/yer-tutucu-denetimi.mjs"
   },
-  "dependencies": {
-    "@fontsource/ibm-plex-mono": "^5.3.0",
-    "@fontsource/nunito": "^5.3.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
-  },
   "devDependencies": {
-    "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.4",
-    "three": "0.170.0",
     "typescript": "~5.6.3",
     "vite": "^6.0.5"
   }

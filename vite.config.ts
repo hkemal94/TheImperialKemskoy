@@ -1,8 +1,6 @@
 import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
 
-// Göreli yol ('./'), ileride masaüstü paketine koyarken işimizi kolaylaştırır.
+// Göreli yol ('./'), GitHub Pages'in alt adresinde de çalışsın diye.
 export default defineConfig({
   base: './',
-  plugins: [react()],
 });
