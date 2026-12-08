@@ -6,6 +6,8 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 
 ## Neredeyiz
 
+8 Aralık 2026: oyun kodu sıfırlandı (Kemal: sıfırdan, en iyisi); yerine 'Yapım aşamasında' sayfası. Belgeler, kararlar, künye ve pullar referans olarak duruyor. Yeni planlama ayrı konuşulacak.
+
 | | |
 |---|---|
 | Aşama | **Baştan** (Kemal, 16 Kasım 2026). Görsel dil seçildi (25 Kasım); sırada İllüstratör'ün yeni çizimleri (mekân, kalem-suluboya), sonra kod |

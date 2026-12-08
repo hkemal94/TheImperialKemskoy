@@ -86,9 +86,13 @@ klasöründe terminalden:
 
 ```
 npm install      # ilk seferde bir kez: gerekli paketleri indirir
-npm run dev      # oyunu tarayıcıda açılacak şekilde başlatır
+npm run dev      # sayfayı tarayıcıda açılacak şekilde başlatır
 npm run build    # hatasız derlendiğini kontrol eder, dist/ klasörüne paketler
 ```
+
+8 Aralık 2026'dan beri oyun kodu sıfırlandı: bu komutlar yalnız "Yapım aşamasında"
+sayfasını açar (`index.html`, `src/main.ts`, yazılar `src/i18n/tr.json` ve `en.json`).
+Yukarıdaki ekran düzeni ve klasör listesi eski iskeleti anlatır; o kod git geçmişinde duruyor.
 
 ## Yayın
 
