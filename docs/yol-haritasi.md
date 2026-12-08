@@ -1,6 +1,6 @@
 # The Imperial Kemskoy · Yol haritası
 
-Son güncelleme: **1 Aralık 2026**. Bu dosya her PR'da güncellenir. KKM'nin
+Son güncelleme: **8 Aralık 2026**. Bu dosya her PR'da güncellenir. KKM'nin
 oyun sayfası onu buradan okur. Kararların ayrıntısı `docs/tasarim-belgesi.md`'de;
 bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazılmaz.
 
@@ -25,6 +25,7 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 
 ## Bitenler
 
+- Çıkışa hazırlık denetimi: `docs/cikis-hazirlik.json` (8 Aralık 2026; öneri `ajans/cikis-tablosu`; 1 var / 3 yarım / 27 yok); KKM'de Çıkışa hazırlık sekmesinde görünür. Oyun kodu değişmedi.
 - Yer tutucu denetimi (1 Aralık 2026, Kemal: ekrana "[YER TUTUCU …]" yazıları çıkmasın): `araclar/yer-tutucu-denetimi.mjs`, `npm run build`'in ilk adımı; `src/i18n/` ve `index.html`'i tarar, bulursa uyarı yazar, derlemeyi durdurmaz. Bu oyunda bulunan yer tutucu yok
 - İç mekân maketi (30 Kasım 2026, Kemal: "Başlasın, benimkinin yerine"): 4 Kasım giriş katı planından three.js ile kurulan basit maket (`araclar/maket/`, `npm run maket` kareleri çeker); masa arkası, sağa, sola, avluya, anahtar panosuna bakış ve kuşbakışı `docs/gorseller/maket/`. Kemal'in cevapları (30 Kasım 2026): iki kademeli banko + alçak bölme; anahtar panosu bar tarafındaki yan dolapta; dışa bakan pencereler düz üstlü, onaylı dış çizimdeki gibi (önce kemerli denmişti, aynı gün düz üstlüye döndü); avluya bakan bütün duvarlar boydan cam, dikmeli (kemer yok). Seçenek kareleri karar kaydı (`docs/maket-sorulari.md`). Taslak, kanon değil
 
