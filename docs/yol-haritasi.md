@@ -1,5 +1,8 @@
 # The Imperial Kemskoy · Yol haritası
 
+**Kısaca:** Eski oyun silindi, baştan ele alınıyor; çizim tarzı seçildi, oynanacak bir sürüm yok.  
+**Sırada:** Kemal'e üç farklı oyun tarzı önerilecek; biri seçilince çizimler ve oyunun yapımı başlayacak.
+
 Son güncelleme: **22 Aralık 2026**. Bu dosya her PR'da güncellenir. KKM'nin
 oyun sayfası onu buradan okur. Kararların ayrıntısı `docs/tasarim-belgesi.md`'de;
 bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazılmaz.
