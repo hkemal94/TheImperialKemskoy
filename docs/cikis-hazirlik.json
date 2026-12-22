@@ -190,7 +190,7 @@
      "id": "lisanslarEmegiGecenler",
      "ad": "Lisanslar ve emeği geçenler",
      "durum": "yarim",
-     "not": "docs/lisanslar.md: uygulama ikonu ve derleme araçları; dışarıdan yazı tipi yok. Oyunda ekran yok"
+     "not": "docs/lisanslar.md: Poppins (SIL OFL 1.1), uygulama ikonu ve derleme araçları. Oyunda ekran yok"
     }
    ]
   },
@@ -226,7 +226,7 @@
      "id": "ikon",
      "ad": "İkon",
      "durum": "var",
-     "not": "public/ikon/ (1024, 512, 192, apple-touch, 32, 16, favicon.ico); Kemal onaylı 30 Kasım-1 Aralık; manifest.webmanifest var"
+     "not": "public/ikon/ (1024, 512, 192, maskable, apple-touch, 32, 16, favicon.ico); Kemal onaylı 30 Kasım-1 Aralık; manifest.webmanifest var"
     },
     {
      "id": "destekEposta",
