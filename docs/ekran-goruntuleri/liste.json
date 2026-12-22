@@ -1,24 +1,24 @@
 {
   "oyun": "The Imperial Kemskoy",
   "kaynak": "https://hkemal94.github.io/TheImperialKemskoy/",
-  "not": "Görsel yenileme dalından (ajans/gorsel-yenileme) yerelde alındı; ana dala birleşince yayındaki oyun da böyle görünür. Oyunda şimdilik tek ekran var, dokunulunca bir şey olmuyor.",
+  "not": "Silinen eski oyunun görüntüleri (15 Kasım 2026). Oyun kodu 8 Aralık 2026'da sıfırlandı; yayında yalnız \"Yapım aşamasında\" sayfası var (görüntüleri docs/ekran/sifirlama/).",
   "goruntuler": [
     {
       "dosya": "telefon-01-resepsiyon.png",
-      "baslik": "Resepsiyon (görsel yenileme)",
+      "baslik": "Eski oyun · Resepsiyon",
       "tarih": "2026-11-15",
       "cihaz": "telefon (yatay, 844x390)",
       "kapak": true
     },
     {
       "dosya": "masaustu-01-resepsiyon.png",
-      "baslik": "Resepsiyon (görsel yenileme)",
+      "baslik": "Eski oyun · Resepsiyon",
       "tarih": "2026-11-15",
       "cihaz": "masaüstü (1280x720)"
     },
     {
       "dosya": "masaustu-02-masa-yakin.png",
-      "baslik": "Masa yakından: telefon, defter, monitör, kart makinesi, anahtar panosu",
+      "baslik": "Eski oyun · Masa yakından: telefon, defter, monitör, kart makinesi, anahtar panosu",
       "tarih": "2026-11-15",
       "cihaz": "masaüstü (1280x720, masa bölgesi, 2 kat çözünürlük)"
     }
