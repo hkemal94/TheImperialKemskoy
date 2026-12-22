@@ -1,6 +1,8 @@
 // Oyun kodu 8 Aralık 2026'da sıfırlandı (Kemal); eski kod git geçmişinde duruyor.
 // Bu dosya yalnız "Yapım aşamasında" sayfasının yazılarını yerleştirir.
 // Ekrandaki her yazı src/i18n/tr.json'dan gelir; İngilizcesi küçük satırda en.json'dan.
+import '@fontsource/poppins/400.css';
+import '@fontsource/poppins/500.css';
 import tr from './i18n/tr.json';
 import en from './i18n/en.json';
 import './stil.css';

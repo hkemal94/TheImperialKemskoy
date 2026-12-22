@@ -5,8 +5,9 @@ ad, kaynak, lisans. Son güncelleme: 22 Aralık 2026 (oyun kodu 8 Aralık'ta sı
 
 ## Yazı tipleri
 
-Depoda ve sayfada **dışarıdan yazı tipi yok.** "Yapım aşamasında" sayfası bilgisayarda varsa Poppins'i, yoksa
-cihazın kendi yazı tipini kullanır (`src/stil.css`); hiçbir yazı tipi dosyası indirilmez.
+| Ad | Nerede | Kaynak | Lisans |
+|---|---|---|---|
+| Poppins (400 ve 500) | "Yapım aşamasında" sayfasının bütün yazıları; sayfayla birlikte gelir, başka siteden istenmez (22 Aralık 2026) | paket `@fontsource/poppins` (https://fontsource.org/fonts/poppins) | SIL Open Font License 1.1 |
 
 Eski oyundaki Nunito ve IBM Plex Mono 8 Aralık 2026'da kodla birlikte kalktı.
 
@@ -14,7 +15,7 @@ Eski oyundaki Nunito ve IBM Plex Mono 8 Aralık 2026'da kodla birlikte kalktı.
 
 | Ad | Nerede | Kaynak | Lisans |
 |---|---|---|---|
-| The Imperial Kemskoy uygulama ikonu | Sekme ikonu (favicon), "Ana ekrana ekle" ikonu (`public/ikon/`, `public/favicon.ico`, `public/manifest.webmanifest`) | Kems Ajans taslağı, Kemal onayladı (30 Kasım–1 Aralık 2026); yalnız boyutlandırıldı | Kems Company'nin |
+| The Imperial Kemskoy uygulama ikonu | Sekme ikonu (favicon), "Ana ekrana ekle" ikonu (`public/ikon/`, `public/favicon.ico`, `public/manifest.webmanifest`) | Kems Ajans taslağı, Kemal onayladı (30 Kasım–1 Aralık 2026); yalnız boyutlandırıldı; iPhone (180) ve Android'in yuvarlak kesimi (`ikon-maskable-512.png`) için saydam köşeler simgenin kendi lacivertiyle dolduruldu (22 Aralık 2026) | Kems Company'nin |
 
 ## Araçlar (sayfaya girmez)
 

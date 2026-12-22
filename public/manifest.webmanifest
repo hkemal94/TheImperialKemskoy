@@ -3,7 +3,7 @@
   "short_name": "The Imperial Kemskoy",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#F3EFE8",
+  "background_color": "#0E1C4F",
   "theme_color": "#0E1C4F",
   "icons": [
     {
@@ -15,6 +15,12 @@
       "src": "ikon/ikon-512.png",
       "sizes": "512x512",
       "type": "image/png"
+    },
+    {
+      "src": "ikon/ikon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
