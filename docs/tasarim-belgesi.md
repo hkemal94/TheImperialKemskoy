@@ -1,6 +1,6 @@
 # The Imperial Kemskoy · Tasarım belgesi
 
-Son güncelleme: **25 Kasım 2026**. Bu belge oyunun tek kaynağıdır; kısa
+Son güncelleme: **22 Aralık 2026**. Bu belge oyunun tek kaynağıdır; kısa
 tutulur: yalnız Kemal'in verdiği kararlar ve açık sorular. Kurgu metni,
 karakter ve misafir adları burada yazılmaz (Kemal'in). Bir karar değişirse
 önce bu belge, sonra kod güncellenir. Düzada bilgisi yalnız KKM'deki
@@ -9,6 +9,8 @@ karakter ve misafir adları burada yazılmaz (Kemal'in). Bir karar değişirse
 **Oyun baştan ele alınıyor** (Kemal, 16 Kasım 2026). Eski çalışma dalı
 `claude/exciting-ride-wteyia`'dan hiçbir şey alınmaz. Yeni kararlar 0. bölümde;
 eski kararlardan geçerli olanlar 1. bölümde, geçersiz olanlar orada işaretli.
+**Oyun kodu 8 Aralık 2026'da sıfırlandı** (Kemal): eski oyun ve iç mekân maketinin kodu silindi (git geçmişinde);
+depoda yalnız "Yapım aşamasında" sayfası var. Bu belgedeki kararlar geçerli.
 
 ## 0. Baştan kararlar (Kemal, 16 Kasım 2026)
 
@@ -50,6 +52,9 @@ Kaynak: Kems Ajans `oneriler/imperial-yeniden-soru-seti-16-11-2026.md` (soru a1�
 
 - **Görünen bölümler:** lobi ve resepsiyon masası, iç avlu. Ayrıca karakter müsaitken
   sağa ve sola bakabilir.
+- **Resepsiyonun ayrıntıları** (Kemal, 30 Kasım 2026; `maket-sorulari.md`): iki kademeli banko, bankolar arasında
+  alçak bölme; anahtar panosu bar tarafındaki yan dolapta; dışa bakan pencereler düz üstlü; avluya bakan duvarlar
+  boydan cam, dikmeli.
 - **Odalar:** anahtar panosu ve oda kartlarıyla görünür (20 oda, 1. bölüm).
 - **Personel** (Kat Hizmetleri, Güvenlik, restoran): telefonla yönlendirilir, ara sıra
   masaya uğrar. Adları Kemal'in ([Kemal]); departmanlara ad uydurulmaz.
@@ -106,7 +111,7 @@ Aşağıdakiler 4 Kasım'dan ve README'nin eski hâlinden kalma; 0. bölümle ye
 | Kontrol | Yalnız fare | 0.3: dokunma ve fare |
 | Ekran düzeni | Üç yatay bölge (lobi, misafir, masa) | 0.3–0.4: masa arkasından birinci şahıs; lobi, iç avlu, sağa sola bakış |
 | Öncelik | "Bekleyebilir; şimdilik yalnız belgeler" | 8. bölüm: baştan plan sırası |
-| Masadaki tarih | Koda gömülü 01.11.2007 | Kod baştan yazılırken Ekim 2008'e göre gelir (8. bölüm, 5. adım) |
+| Masadaki tarih | Koda gömülü 01.11.2007 (kod silindi, 8 Aralık) | Kod baştan yazılırken Ekim 2008'e göre gelir (8. bölüm, 5. adım) |
 
 ## 1.1 Ödül: pul koleksiyonu (Kemal, 15 Kasım 2026)
 
@@ -139,6 +144,7 @@ Her adım bir öncekinin onayıyla başlar; acele yok, tarih yazılmaz.
 2. **Görsel dil denemeleri** (İllüstratör): bitti (25 Kasım 2026); üç deneme.
 3. **Kemal seçer:** bitti (25 Kasım 2026). Kalem-suluboya mekân, Canva'da kâğıt kukla karakterler (0.3).
 4. **Çizimler** (İllüstratör): seçilen dille ekranlar ve parçalar; önce mekân (kalem-suluboya). Otel binasının
-   biçimi KKM'deki otel modelinden ve planlarından alınır, ek uydurma yok (0.3).
+   biçimi KKM'deki otel modelinden ve planlarından alınır, ek uydurma yok (0.3). İlk taslaklar 28–29 Kasım'da geldi,
+   Kemal onaylamadı (`gorseller/mekan/`).
 5. **Kod** (Oyun Geliştiricisi): yalnız Kemal'in onayladığı çizimlerle, ayrı dalda öneri PR'ıyla.
-   Şu anki iskelet kod bu adıma kadar olduğu gibi durur.
+   Eski iskelet kod 8 Aralık 2026'da silindi; bu adıma kadar yalnız "Yapım aşamasında" sayfası durur.

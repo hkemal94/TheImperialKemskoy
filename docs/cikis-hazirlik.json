@@ -1,6 +1,6 @@
 {
  "oyun": "The Imperial Kemskoy",
- "denetim": "2026-12-08",
+ "denetim": "2026-12-22",
  "gruplar": [
   {
    "id": "menuler",
@@ -10,7 +10,7 @@
      "id": "anaEkran",
      "ad": "Ana ekran",
      "durum": "yok",
-     "not": "src/App.tsx: yalnız tek sahne (Lobi/Misafir/Masa SVG); menü ya da başlangıç ekranı yok. Oyun baştan ele alınıyor (16 Kasım); depoda yalnız eski tek ekranlık iskelet var (README), oyun mantığı kodu yazılmadı"
+     "not": "Oyun kodu 8 Aralık'ta sıfırlandı; yalnız \"Yapım aşamasında\" sayfası var (index.html, src/main.ts). Menü yok"
     },
     {
      "id": "ayarlar",
@@ -22,7 +22,7 @@
      "id": "duraklat",
      "ad": "Duraklat",
      "durum": "yok",
-     "not": "Oyun döngüsü yok, duraklat yok"
+     "not": "Oyun yok, duraklat yok"
     },
     {
      "id": "nasilOynanir",
@@ -46,31 +46,31 @@
      "id": "muzik",
      "ad": "Müzik",
      "durum": "yok",
-     "not": "Kodda ses yok; tasarım belgesi: \"ortam sesi ve az efekt; müzik seyrek\" (satır 76), uygulanmadı"
+     "not": "Ses yok; karar: ortam sesi ve az efekt, müzik seyrek (tasarım belgesi 0.6)"
     },
     {
      "id": "dokunmaSesi",
      "ad": "Dokunma / kart sesi",
      "durum": "yok",
-     "not": "Kodda ses yok; tasarım belgesi: \"ortam sesi ve az efekt; müzik seyrek\" (satır 76), uygulanmadı"
+     "not": "Ses yok; karar: ortam sesi ve az efekt, müzik seyrek (tasarım belgesi 0.6)"
     },
     {
      "id": "kazanmaSesi",
      "ad": "Kazanma / ödül sesi",
      "durum": "yok",
-     "not": "Kodda ses yok; tasarım belgesi: \"ortam sesi ve az efekt; müzik seyrek\" (satır 76), uygulanmadı"
+     "not": "Ses yok; karar: ortam sesi ve az efekt, müzik seyrek (tasarım belgesi 0.6)"
     },
     {
      "id": "ayarMuzikEfektAyri",
      "ad": "Müzik ve efekt ayrı aç-kapa",
      "durum": "yok",
-     "not": "Kodda ses yok; tasarım belgesi: \"ortam sesi ve az efekt; müzik seyrek\" (satır 76), uygulanmadı"
+     "not": "Ses yok; karar: ortam sesi ve az efekt, müzik seyrek (tasarım belgesi 0.6)"
     },
     {
      "id": "sesSeviyesi",
      "ad": "Ses seviyesi",
      "durum": "yok",
-     "not": "Kodda ses yok; tasarım belgesi: \"ortam sesi ve az efekt; müzik seyrek\" (satır 76), uygulanmadı"
+     "not": "Ses yok; karar: ortam sesi ve az efekt, müzik seyrek (tasarım belgesi 0.6)"
     }
    ]
   },
@@ -118,13 +118,13 @@
      "id": "renkKorlugu",
      "ad": "Renk körlüğüne uygun",
      "durum": "yok",
-     "not": "Oynanış olmadığı için uygulanamaz/yok"
+     "not": "Oyun yok"
     },
     {
      "id": "animasyonAzalt",
      "ad": "Animasyonları azalt",
      "durum": "yok",
-     "not": "prefers-reduced-motion kullanımı yok"
+     "not": "Sayfada animasyon yok; oyun yok"
     }
    ]
   },
@@ -136,7 +136,7 @@
      "id": "yerel",
      "ad": "Yerel kayıt",
      "durum": "yok",
-     "not": "localStorage kullanımı yok; kayıt sistemi yok"
+     "not": "Kayıt yok; sayfa telefonda hiçbir şey saklamaz"
     },
     {
      "id": "bulut",
@@ -154,13 +154,13 @@
      "id": "tr",
      "ad": "Türkçe",
      "durum": "yarim",
-     "not": "src/i18n/tr.json yalnız 16 anahtar (lobi, masa ve monitör etiketleri); src/data/days, dialogues, guests JSON dosyaları ~120 bayt boş iskelet, rooms.json yalnız oda numaraları"
+     "not": "src/i18n/tr.json: yalnız \"Yapım aşamasında\" sayfasının üç yazısı; oyunun yazıları henüz yok"
     },
     {
      "id": "en",
      "ad": "İngilizce",
-     "durum": "yok",
-     "not": "en.json yok; i18n/index.ts yalnız tr yükler (yeni dil için en.json eklemek yeterli diye yorum var); eksik anahtar denetimi yok (eksik anahtarda anahtarın kendisi görünür)"
+     "durum": "yarim",
+     "not": "src/i18n/en.json: aynı üç yazının İngilizcesi; sayfada yalnız durum satırı İngilizce de görünür. Anahtarlar tutmazsa derleme hata verir; dil seçimi yok"
     }
    ]
   },
@@ -190,7 +190,7 @@
      "id": "lisanslarEmegiGecenler",
      "ad": "Lisanslar ve emeği geçenler",
      "durum": "yarim",
-     "not": "docs/lisanslar.md yalnız yazı tipleri (Nunito, IBM Plex Mono OFL), ikon ve three.js (maket aracı) için; yeni çizim ve kukla karakterler (yapay zekâ/Canva) eklendikçe yazılacak; oyunda ekran yok"
+     "not": "docs/lisanslar.md: uygulama ikonu ve derleme araçları; dışarıdan yazı tipi yok. Oyunda ekran yok"
     }
    ]
   },
@@ -214,7 +214,7 @@
      "id": "magazaGorselleri",
      "ad": "Mağaza görselleri",
      "durum": "yarim",
-     "not": "docs/gorseller/mekan ve maket çizim taslakları var (Kemal onayı bekliyor); oyundan alınmış mağaza görseli yok (oyun yok)"
+     "not": "docs/gorseller/mekan (çizim taslakları, Kemal onaylamadı) ve docs/gorseller/maket (silinen maketin kareleri) var; oyundan alınmış mağaza görseli yok"
     },
     {
      "id": "aciklama",
@@ -238,9 +238,9 @@
   }
  ],
  "veriler": [
-  "Hiçbir veri toplanmıyor ya da saklanmıyor: kodda localStorage, IndexedDB, fetch, Firebase, analitik, reklam SDK'sı yok (git grep src index.html public boş; src/ yalnız App.tsx, 4 bileşen, i18n ve boş iskelet JSON)",
-  "Yazı tipleri @fontsource/nunito ve @fontsource/ibm-plex-mono paketlerinden, dış istek yok",
+  "Hiçbir veri toplanmıyor ya da saklanmıyor: tek sayfa, kodda yerel kayıt, ağ isteği, analitik, reklam yok (src/main.ts, 22 Aralık)",
+  "Yazı tipi indirilmez: cihazdaki Poppins ya da sistem yazı tipi (src/stil.css)",
   "Dolaylı: GitHub Pages barındırması IP/tarayıcı bilgisini sunucu günlüğüne düşürür",
-  "Not: oyun baştan ele alınıyor, bu yüzden bu envanter yalnız bugünkü iskeleti kapsar; kod yazıldıkça yeniden yapılmalı"
+  "Oyun baştan yazılacak; kod yazıldıkça bu liste yeniden yapılır"
  ]
 }
