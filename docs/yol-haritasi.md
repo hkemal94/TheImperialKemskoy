@@ -9,6 +9,8 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 
 **Kural (Kemal, 24 Aralık 2026):** hiçbir paket Android simülatöründe (13–16) açılış denemesinden geçmeden imzalanmaz ve testçilere gitmez: iki açılış, internetsiz açılış, varsa reklam/ödül akışı, ekran görüntüsü. Her Play yüklemesinden sonra lansman öncesi rapora bakılır. Bu oyunun Android paketi henüz yok; deneme iş akışı paket işi başlarken ilk adım olarak kurulur.
 
+**Kural (Kemal, 24 Aralık 2026):** kapalı teste gitmeden önce dördü de hazır olur: AdMob kaydı ve test modu, testçi listesi, Testers Community siparişi (ödemeyi yalnız Kemal yapar), aynı paketin Kemal'in telefonunda açılması.
+
 ## Neredeyiz
 
 8 Aralık 2026: oyun kodu sıfırlandı (Kemal: sıfırdan, en iyisi); yerine 'Yapım aşamasında' sayfası. Belgeler, kararlar, künye ve pullar referans olarak duruyor. Yeni planlama ayrı konuşulacak: Ocak 2027'de Kemal'e üç farklı oyun tarzı önerisi gelecek (Kemal, 15 Aralık 2026).
