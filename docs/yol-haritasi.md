@@ -30,6 +30,7 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 
 ## Bitenler
 
+- Yayın listesinde sıra (24 Aralık 2026; öneri `ajans/yayin-listesi-24-aralik`; yalnız belge): bitmemiş 20 madde "sonra" diye işaretlendi; önce oyun tarzı seçilecek
 - Yayın listesi (24 Aralık 2026; öneri `ajans/yayin-listesi`; yalnız belge): KKM'nin 25 maddesi gerçek hâliyle yazıldı (`docs/cikis-hazirlik.json`); hesap düzeyindeki dört madde ve ikon dışında yapılan yok, çünkü oynanacak oyun yok
 - Oyun kodu sıfırlandı (8 Aralık 2026, Kemal: sıfırdan; `ajans/kod-sifirlama`): eski oyun, örnek içerik dosyaları, yazı tipi paketleri ve maketin kodu silindi (git geçmişinde); yerine "Yapım aşamasında" sayfası (Türkçe, altında küçük İngilizce)
 - Çıkışa hazırlık denetimi: `docs/cikis-hazirlik.json` (8 Aralık 2026; öneri `ajans/cikis-tablosu`; 1 var / 3 yarım / 27 yok); KKM'de Çıkışa hazırlık sekmesinde görünür. Oyun kodu değişmedi.
