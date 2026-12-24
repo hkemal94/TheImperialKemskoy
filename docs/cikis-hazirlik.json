@@ -17,6 +17,7 @@
    },
    "reklam-hesabi": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "kanit": "docs/tasarim-belgesi.md",
     "not": "Açılmadı; para modeli şimdilik yok (Kemal).",
     "tarih": "2026-12-24"
@@ -29,27 +30,32 @@
    },
    "oyun-ici": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "kanit": "docs/yol-haritasi.md",
     "not": "Oynanacak sürüm yok: oyun kodu 8 Aralık'ta silindi, yerinde \"Yapım aşamasında\" sayfası var. Önce oyun tarzı seçilecek (Ocak 2027).",
     "tarih": "2026-12-24"
    },
    "reklam-oyunda": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Oyun yok; para modeli şimdilik yok (Kemal).",
     "tarih": "2026-12-24"
    },
    "reklam-onay-formu": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Oyun yok, reklam yok.",
     "tarih": "2026-12-24"
    },
    "hukuki-sayfalar": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Gizlilik, koşullar ve KVKK metni yok.",
     "tarih": "2026-12-24"
    },
    "lisanslar": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "kanit": "docs/lisanslar.md",
     "not": "Yalnız bekleme sayfasının lisans listesi var; oyun yapılınca yazılacak.",
     "tarih": "2026-12-24"
@@ -62,6 +68,7 @@
    },
    "magaza-metni": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Oyun baştan yapılacak; başlanmadı.",
     "tarih": "2026-12-24"
    },
@@ -73,66 +80,85 @@
    },
    "ekran-goruntuleri": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Oyun olmadığı için yok; depodakiler çizim taslağı.",
     "tarih": "2026-12-24"
    },
    "one-cikan-gorsel": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Oyun baştan yapılacak; başlanmadı.",
     "tarih": "2026-12-24"
    },
    "kategori-iletisim": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Seçilmedi.",
     "tarih": "2026-12-24"
    },
    "ad-aramasi": {
     "durum": "bilinmiyor",
+    "sira": "sonra",
     "not": "Depoda arama yapıldığına dair kayıt yok.",
     "tarih": "2026-12-24"
    },
    "veri-guvenligi": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Oyun baştan yapılacak; başlanmadı.",
     "tarih": "2026-12-24"
    },
    "yas-derecelendirmesi": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Oyun baştan yapılacak; başlanmadı.",
     "tarih": "2026-12-24"
    },
    "icerik-beyanlari": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Oyun baştan yapılacak; başlanmadı.",
     "tarih": "2026-12-24"
    },
    "android-paketi": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Paketlenecek oyun yok.",
+    "tarih": "2026-12-24"
+   },
+   "acilis-denemesi": {
+    "durum": "yapilmadi",
+    "sira": "sonra",
+    "not": "Android paketi henüz yok. Paket yapılınca imzadan önce simülatörde açılış denemesinden geçer (Kemal, 24 Aralık).",
     "tarih": "2026-12-24"
    },
    "yukleme-anahtari": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Android paketi yok.",
     "tarih": "2026-12-24"
    },
    "play-uygulama": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Play Console'da bu oyunun uygulaması oluşturulmadı.",
     "tarih": "2026-12-24"
    },
    "kapali-test": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Oyun baştan yapılacak; başlanmadı.",
     "tarih": "2026-12-24"
    },
    "acik-yayin": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Oyun baştan yapılacak; başlanmadı.",
     "tarih": "2026-12-24"
    },
    "magaza-baglantisi": {
     "durum": "yapilmadi",
+    "sira": "sonra",
     "not": "Mağaza sayfası yok.",
     "tarih": "2026-12-24"
    }

@@ -7,6 +7,8 @@ Son güncelleme: **24 Aralık 2026**. Bu dosya her PR'da güncellenir. KKM'nin
 oyun sayfası onu buradan okur. Kararların ayrıntısı `docs/tasarim-belgesi.md`'de;
 bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazılmaz.
 
+**Kural (Kemal, 24 Aralık 2026):** hiçbir paket Android simülatöründe (13–16) açılış denemesinden geçmeden imzalanmaz ve testçilere gitmez: iki açılış, internetsiz açılış, varsa reklam/ödül akışı, ekran görüntüsü. Her Play yüklemesinden sonra lansman öncesi rapora bakılır. Bu oyunun Android paketi henüz yok; deneme iş akışı paket işi başlarken ilk adım olarak kurulur.
+
 ## Neredeyiz
 
 8 Aralık 2026: oyun kodu sıfırlandı (Kemal: sıfırdan, en iyisi); yerine 'Yapım aşamasında' sayfası. Belgeler, kararlar, künye ve pullar referans olarak duruyor. Yeni planlama ayrı konuşulacak: Ocak 2027'de Kemal'e üç farklı oyun tarzı önerisi gelecek (Kemal, 15 Aralık 2026).
@@ -30,6 +32,7 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 
 ## Bitenler
 
+- Yayın listesinde sıra (24 Aralık 2026; öneri `ajans/yayin-listesi-24-aralik`; yalnız belge): bitmemiş 20 madde "sonra" diye işaretlendi; önce oyun tarzı seçilecek
 - Yayın listesi (24 Aralık 2026; öneri `ajans/yayin-listesi`; yalnız belge): KKM'nin 25 maddesi gerçek hâliyle yazıldı (`docs/cikis-hazirlik.json`); hesap düzeyindeki dört madde ve ikon dışında yapılan yok, çünkü oynanacak oyun yok
 - Oyun kodu sıfırlandı (8 Aralık 2026, Kemal: sıfırdan; `ajans/kod-sifirlama`): eski oyun, örnek içerik dosyaları, yazı tipi paketleri ve maketin kodu silindi (git geçmişinde); yerine "Yapım aşamasında" sayfası (Türkçe, altında küçük İngilizce)
 - Çıkışa hazırlık denetimi: `docs/cikis-hazirlik.json` (8 Aralık 2026; öneri `ajans/cikis-tablosu`; 1 var / 3 yarım / 27 yok); KKM'de Çıkışa hazırlık sekmesinde görünür. Oyun kodu değişmedi.
