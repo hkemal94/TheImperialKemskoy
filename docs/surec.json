@@ -1,0 +1,46 @@
+{
+  "_aciklama": "Oyunun fikirden yayına süreci: hangi fazdayız, her fazda ne bitti, sırada ne var, Kemal'de ne var. KKM'nin Süreç ekranı bu dosyayı okur. Kaynağı tasarım belgesi ve yol haritasıdır; orada olmayan şey buraya yazılmaz. Her PR'da bakılır: faz, biten iş ya da açık soru değiştiyse aynı PR'da güncellenir. Yayın maddeleri burada değil, docs/cikis-hazirlik.json'dadır.",
+  "oyun": "The Imperial Kemskoy",
+  "guncelleme": "2026-12-24",
+  "faz": "konsept",
+  "fazlar": {
+    "konsept": {
+      "bitti": [
+        "Oyunun özü: sakin resepsiyon masası, belge karşılaştırma, otel işletme ve misafirlerden sezilen hikâye",
+        "Oyuncu: yüzü görünmeyen, şimdilik adsız bir resepsiyonist",
+        "Dönem Ekim 2008; otel 1954 yapımı",
+        "Görsel dil: mekân kalem ve suluboya, karakterler kâğıt kukla",
+        "Önce tarayıcıda oynanır; şimdilik para kazanma yok"
+      ],
+      "sirada": ["Ocak 2027'de üç farklı oyun tarzı önerisi gelecek"],
+      "sende": ["Öneriler gelince: üç oyun tarzından birini seçmek"]
+    },
+    "gdd": {
+      "bitti": [
+        "Bir gün bir vardiya: sabah masa açılır, akşam devir teslimle biter",
+        "Masa işleri: giriş, çıkış, telefon ve istekler, sorun çözme",
+        "Masanın arkasından bakış; yatay ekran, dokunma ve fare",
+        "Görünen yerler: lobi, resepsiyon masası ve iç avlu; 20 oda anahtar panosu ve oda kartlarıyla",
+        "Misafir konuşur, oyuncu 2–3 cevaptan birini seçer",
+        "Öbür personel telefonla yönlendirilir, ara sıra masaya uğrar",
+        "İki mod: hikâyede takvim Ekim 2008'den ilerler, serbestte hep Ekim 2008'de kalır",
+        "Ödül: pul koleksiyonu; seri Ocak 2027'den başlar",
+        "Ses: ortam sesi, az efekt, seyrek müzik"
+      ],
+      "sende": [
+        "Hikâye modu ile serbest modun takvim dışındaki farkları",
+        "Zorluk seviyeleri ve hangi becerinin hangi seviyede açıldığı",
+        "Kaybetme: misafir memnuniyeti, gün sonu değerlendirmesi ya da çok hata; hangisi hangi modda",
+        "Resepsiyonistin ileride adı olacak mı",
+        "Pulların nasıl kazanılacağı ve ayın görevleri",
+        "Karakter, misafir, personel ve mekân adları"
+      ]
+    },
+    "dikey": {
+      "sirada": [
+        "Oyun tarzı seçilince mekân çizimlerinin devamı; ilk taslaklar duruyor, onaylanmadı",
+        "Oyunun yapımı, yalnız onayladığın çizimlerle"
+      ]
+    }
+  }
+}
