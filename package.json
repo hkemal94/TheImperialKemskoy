@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port 4730",
-    "build": "node araclar/yer-tutucu-denetimi.mjs && tsc -b && vite build",
+    "build": "node araclar/yer-tutucu-denetimi.mjs && node araclar/surec-denetimi.mjs && tsc -b && vite build",
     "preview": "vite preview",
     "denetim:yer-tutucu": "node araclar/yer-tutucu-denetimi.mjs"
   },

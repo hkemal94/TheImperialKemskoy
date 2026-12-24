@@ -26,7 +26,8 @@ karşılaştırma, otel işletme ve misafirlerden sezilen hikâyenin harmanı.
 ├── .github/workflows/
 │   └── yayinla.yml         Sayfayı derleyip GitHub Pages'te yayınlar
 ├── araclar/
-│   └── yer-tutucu-denetimi.mjs  Derlemeden önce ekrandaki yazılarda yer tutucu arar
+│   ├── yer-tutucu-denetimi.mjs  Derlemeden önce ekrandaki yazılarda yer tutucu arar
+│   └── surec-denetimi.mjs  Derlemeden önce süreç dosyasının bozuk olmadığına bakar
 ├── public/                 Uygulama ikonu ve "Ana ekrana ekle" bilgisi
 ├── src/
 │   ├── main.ts             Sayfanın yazılarını yerleştirir
@@ -36,6 +37,7 @@ karşılaştırma, otel işletme ve misafirlerden sezilen hikâyenin harmanı.
     ├── tasarim-belgesi.md  Oyunun tek kaynağı: kararlar ve açık sorular
     ├── yol-haritasi.md     Neredeyiz, sıra, bitenler
     ├── maket-sorulari.md   İç mekân için dört soru ve Kemal'in cevapları (karar kaydı)
+    ├── surec.json          Oyunun fikirden yayına fazları (KKM okur)
     ├── cikis-hazirlik.json Çıkışa hazırlık listesi (KKM okur)
     ├── lisanslar.md        Dışarıdan gelen parçalar ve lisansları
     ├── gorseller/          Mekân çizimi taslakları ve silinen maketten kalan kareler
