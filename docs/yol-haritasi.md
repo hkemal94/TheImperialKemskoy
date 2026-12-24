@@ -44,7 +44,8 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 - Görsel dil kararı (25 Kasım 2026, Kemal): mekân kalem-suluboya, karakterler Canva'da kâğıt kukla (denemelerden 1. ve 2.'nin dili); otel binasının biçimi KKM'deki otel modelinden ve planlarından, ek uydurma yok
 - Baştan kararlar (16 Kasım 2026, Kemal): öz (resepsiyon, belge karşılaştırma, işletme, hikâye harmanı), adsız resepsiyonist, vardiya günü, bütün masa işleri, zorluğa göre açılan beceriler, birinci şahıs masa arkası, yatay ekran ve dokunma + fare, lobi + iç avlu + sağa sola bakış, anahtar panosu ve oda kartları, personel telefonla, hikâye ve sandbox modları, iki tür ayın görevi, seçmeli konuşma (metinler ajanlardan taslak, Kemal onaylar), ortam sesi, web önce, para modeli şimdilik yok
 - Dönem kararı (16 Kasım 2026, Kemal): oyun **Ekim 2008**'de geçer
-- Pul koleksiyonu kararı (15 Kasım 2026): ayın pulu o ayın görevi bitince gelir
+- Pul koleksiyonu kararı (6 Aralık 2026, Kemal; belgeye 24 Aralık'ta yazıldı): seri Ocak 2027'den başlar, renkli ağaç baskı, takvimle kazanılmaz; nasıl kazanılacağı açık. Çizimler mekân çizimleri onaylanınca
+- Geçersiz (6 Aralık 2026): ~~ayın pulu o ayın görevi bitince gelir~~ (15 Kasım 2026)
 
 ### Eski, baştan (Kemal 16 Kasım: oyun baştan ele alınıyor)
 
@@ -63,5 +64,6 @@ Aşağıdaki işler yapılmıştı; yeni planda esas alınmaz. Eski oyunun kodu 
 - Zorluk seviyeleri ve hangi becerinin hangi seviyede açık olduğu
 - Kaybetme hangi modda, hangi biçimde
 - Oyuncunun ileride adı olacak mı
-- Ayın görevlerinin içerikleri (iki tür)
+- Pulların nasıl kazanılacağı (takvimle değil; oyun baştan ele alınınca)
+- Ayın görevi kalacak mı; kalırsa içerikleri (iki tür)
 - Karakter, misafir, personel ve mekân adları (Kemal'in)

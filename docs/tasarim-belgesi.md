@@ -1,6 +1,6 @@
 # The Imperial Kemskoy · Tasarım belgesi
 
-Son güncelleme: **22 Aralık 2026**. Bu belge oyunun tek kaynağıdır; kısa
+Son güncelleme: **24 Aralık 2026**. Bu belge oyunun tek kaynağıdır; kısa
 tutulur: yalnız Kemal'in verdiği kararlar ve açık sorular. Kurgu metni,
 karakter ve misafir adları burada yazılmaz (Kemal'in). Bir karar değişirse
 önce bu belge, sonra kod güncellenir. Düzada bilgisi yalnız KKM'deki
@@ -71,7 +71,8 @@ Kaynak: Kems Ajans `oneriler/imperial-yeniden-soru-seti-16-11-2026.md` (soru a1�
 - **Ayın görevi** (pul koleksiyonu, 1.1) iki türdür:
   1. Özel misafir ya da grup ağırlama.
   2. Ay boyu süren bir iş.
-  İçerikleri Kemal'in ([Kemal]).
+  İçerikleri Kemal'in ([Kemal]). Pul artık bu göreve bağlı değil (6 Aralık 2026); görevin kalıp kalmayacağı, pulun
+  kazanımıyla birlikte netleşecek (1.1, 7. bölüm).
 
 ### 0.6 Metin ve ses
 
@@ -97,7 +98,7 @@ Kaynak: Kems Ajans `oneriler/imperial-yeniden-soru-seti-16-11-2026.md` (soru a1�
 | Otel | 1954 yapımı |
 | Oda | 20 oda = 4 oda katı × 5 oda (giriş katı ayrı) (101–105, 201–205, 301–305, 401–405); anahtar panosu bu düzende |
 | Dönem | **Ekim 2008** (Kemal, 16 Kasım 2026; eski hâli "2007 sonu – 2008") |
-| Ödül | Pul koleksiyonu; ayın pulu o ayın görevi bitince gelir (1.1) |
+| Ödül | Pul koleksiyonu; seri Ocak 2027'den başlar, takvimle kazanılmaz; nasıl kazanılacağı açık (Kemal, 6 Aralık 2026; 1.1) |
 | Örnek oyun | *Papers, Please* yalnız oynanış TÜRÜ (belge karşılaştırma) olarak örnektir; görseli, karakteri, adı kopyalanmaz |
 
 ### 1.0.1 Eski, geçersiz (Kemal 16 Kasım: baştan)
@@ -120,8 +121,17 @@ Her ay bir pul; bir çeyreğin üç pulu toplanınca daha büyük **4. pul** ("3
 gibi, her pul ayrı tasarım, pulun üstünde yazı yok (çeyrek ve yıl altında). Oyunlar arasında ortak
 koleksiyon sayfası. Ayrıntı: Kems-Ajans deposunda `docs/pul-koleksiyonu.md`. Kod yapısı kart oyunundaki
 `src/pul/` klasörü örnek alınarak kurulacak.
-**Ayın pulu, o ayın görevi bitince gelir** (Kemal, 15 Kasım 2026). Her ay oyunda tek bir büyük görev olur;
-görevin iki türü var (0.5); içerikleri [Kemal].
+**Bu oyunun pulları** (Kemal, 6 Aralık 2026):
+
+- Seri **Ocak 2027**'den başlar; pullar renkli ağaç baskı tarzında.
+- **Takvimle kazanılmaz** ("Takvim yapmayız başka bir kazanımı olur"). Nasıl kazanılacağı açık; oyun baştan ele
+  alınınca seçilir (7. bölüm).
+- Pul çizimleri, mekân çizimleri onaylanınca başlar.
+
+**Geçersiz (6 Aralık 2026):** ~~Ayın pulu, o ayın görevi bitince gelir~~ (Kemal, 15 Kasım 2026).
+
+**Ayın görevi:** her ay oyunda tek bir büyük görev (Kemal, 15 Kasım 2026); iki türü var (0.5), içerikleri [Kemal].
+Kalıp kalmayacağı da pulun kazanımı seçilirken netleşecek.
 
 ## 7. Açık sorular (Kemal'in kararını bekliyor)
 
@@ -129,12 +139,13 @@ görevin iki türü var (0.5); içerikleri [Kemal].
 - **Zorluk seviyeleri:** kaç seviye, hangi beceriler (oda dağıtma, tutarsızlık yakalama, hız, doğru cevap) hangi seviyede açık? Sayılar [Kemal].
 - **Kaybetme hangi modda:** memnuniyet, gün sonu değerlendirmesi, çok hatada bitiş; hangisi hangi mod ve zorlukta?
 - **Oyuncunun adı:** resepsiyonist ileride bir ad alacak mı? (Ad Kemal'in.)
-- Ayın görevlerinin içerikleri (iki tür, 0.5): [Kemal].
+- **Pulların kazanımı** (1.1): takvimle değil; nasıl? Acil değil, oyun baştan ele alınınca seçilir (Kemal, 6 Aralık 2026).
+- **Ayın görevi:** kalacak mı (pulun kazanımıyla birlikte netleşecek)? Kalırsa içerikleri (iki tür, 0.5): [Kemal].
 - Karakter, misafir, personel ve mekân adları: [Kemal].
 - ~~Görsel dil: İllüstratör'ün denemelerinden hangisi?~~ Cevaplandı (Kemal, 25 Kasım): kalem-suluboya mekân, kâğıt kukla karakterler (0.3).
 - ~~Oynanış döngüsü, kazanma/kaybetme, gün yapısı, ses~~ Cevaplandı (Kemal, 16 Kasım): 0. bölüm.
 - ~~Dönem: 2007 sonu – 2008 mi, Ekim 2008 mi?~~ Cevaplandı (Kemal, 16 Kasım): Ekim 2008.
-- ~~Pul koleksiyonu (1.1): bu oyunda bir ayın pulu nasıl kazanılır?~~ Cevaplandı (Kemal, 15 Kasım): o ayın görevi bitince; her ay tek büyük görev.
+- ~~Pul koleksiyonu (1.1): bu oyunda bir ayın pulu nasıl kazanılır?~~ 15 Kasım'daki cevap (o ayın görevi bitince) 6 Aralık'ta geçersiz oldu; soru yukarıda yeniden açık.
 
 ## 8. Baştan plan (Kemal, 16 Kasım 2026)
 
