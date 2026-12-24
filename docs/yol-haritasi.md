@@ -3,7 +3,7 @@
 **Kısaca:** Eski oyun silindi, baştan ele alınıyor; çizim tarzı seçildi, oynanacak bir sürüm yok.  
 **Sırada:** Kemal'e üç farklı oyun tarzı önerilecek; biri seçilince çizimler ve oyunun yapımı başlayacak.
 
-Son güncelleme: **22 Aralık 2026**. Bu dosya her PR'da güncellenir. KKM'nin
+Son güncelleme: **24 Aralık 2026**. Bu dosya her PR'da güncellenir. KKM'nin
 oyun sayfası onu buradan okur. Kararların ayrıntısı `docs/tasarim-belgesi.md`'de;
 bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazılmaz.
 
@@ -30,6 +30,7 @@ bu sayfa yalnız nerede olduğumuzu ve sırayı gösterir. Tarih ve süre yazıl
 
 ## Bitenler
 
+- Yayın listesi (24 Aralık 2026; öneri `ajans/yayin-listesi`; yalnız belge): KKM'nin 25 maddesi gerçek hâliyle yazıldı (`docs/cikis-hazirlik.json`); hesap düzeyindeki dört madde ve ikon dışında yapılan yok, çünkü oynanacak oyun yok
 - Oyun kodu sıfırlandı (8 Aralık 2026, Kemal: sıfırdan; `ajans/kod-sifirlama`): eski oyun, örnek içerik dosyaları, yazı tipi paketleri ve maketin kodu silindi (git geçmişinde); yerine "Yapım aşamasında" sayfası (Türkçe, altında küçük İngilizce)
 - Çıkışa hazırlık denetimi: `docs/cikis-hazirlik.json` (8 Aralık 2026; öneri `ajans/cikis-tablosu`; 1 var / 3 yarım / 27 yok); KKM'de Çıkışa hazırlık sekmesinde görünür. Oyun kodu değişmedi.
 - Yer tutucu denetimi (1 Aralık 2026, Kemal: ekrana "[YER TUTUCU …]" yazıları çıkmasın): `araclar/yer-tutucu-denetimi.mjs`, `npm run build`'in ilk adımı; `src/i18n/` ve `index.html`'i tarar, bulursa uyarı yazar, derlemeyi durdurmaz. Bu oyunda bulunan yer tutucu yok
